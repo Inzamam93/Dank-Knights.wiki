@@ -1,11 +1,11 @@
 # High Level Concept
 ### Concept 
-Break down:
-* A comedic dungeons & dragons style campaign.
+Break down: (of some ideas)
+* A comedic campaign setting with characters representing cultural stereotypes, with a few D&D influences.
 * The game's characters have overly stereotyped personalities of specific groups of people/races/walks of life throughout history.
 * These characters would possess abilities(combat/non-combat) and spells that would hysterically match their stereotypical traits.
 
-Concept tweet: "_A comedic D&D style campaign with overly stereotyped characters._"
+Concept tweet: "_To embark in a comedic campaign(s) with overly stereotyped characters._"
 
 
 
@@ -24,9 +24,9 @@ Concept tweet: "_A comedic D&D style campaign with overly stereotyped characters
 Characters - all characters in the game will be representing a respective cultural stereotype, both modern and historic
 
 Some stereotypes include: 
-* Black American street gangsters. Pants hanging low, bling, top hand-concave style of pointing guns, etc.
+* African-American street gangsters. Pants hanging low, bling, top hand-concave style of pointing guns, etc.
 * Cholos. Name: El Burrito (placeholder). Cholos could level up to "el jefe"
-* Rich colonial British smart-arse, douchebag with a monocle, a pipe, and a twirly mustache. Speaks a version of Queen's English.
+* Rich colonial British smart-arse, with a monocle, a pipe, and a twirly mustache. Speaks a version of Queen's English.
 * Roadman. Possibly from North London.
 * Rastafarian. 
 * Japanese gangster (Yakuza). Name: Rin Okuzuma (placeholder)
